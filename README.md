@@ -1,6 +1,6 @@
 # Murat Kucukosmanoglu
 
-**Biomedical ML Researcher · D-Prime LLC & UMBC**
+**Biomedical ML Researcher · D-Prime LLC**
 
 I work at the intersection of machine learning and physiological signal processing — building tools to extract meaningful clinical and behavioral insights from ECG, PPG, EEG, fMRI, and wearable sensor data.
 
@@ -55,3 +55,4 @@ I work at the intersection of machine learning and physiological signal processi
 ---
 
 *76 citations · h-index 5 · [Full publication list](https://scholar.google.com/citations?user=OxQ9vAUAAAAJ)*
+
